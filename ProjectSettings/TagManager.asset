@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Walls
+  - DeathZone
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - MiscDecor
+  - Solid
+  - 
+  - Background
+  - BackgroundObject
+  - Bushes
+  - Sky
+  - DeathZone
+  - TrueBackground
+  - Bushes1
+  - Bean
+  - ObjectBackgrounds
+  - CloudParallaxBack
+  - Corner
+  - AfterSky
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: TrueBackground
+    uniqueID: 1241291209
+    locked: 0
+  - name: CloudParallaxBack
+    uniqueID: 1017595265
+    locked: 0
+  - name: ObjectBackgrounds
+    uniqueID: 1452490671
+    locked: 0
+  - name: Sky
+    uniqueID: 3532029801
+    locked: 0
+  - name: AfterSky
+    uniqueID: 3555803349
+    locked: 0
+  - name: Background
+    uniqueID: 1015530057
+    locked: 0
+  - name: BackgroundObjects
+    uniqueID: 3931131777
+    locked: 0
+  - name: Bushes
+    uniqueID: 1363971797
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Bushes1
+    uniqueID: 2311256419
+    locked: 0
+  - name: Ground
+    uniqueID: 4023397425
+    locked: 0
+  - name: BGBoundry
+    uniqueID: 3486535115
+    locked: 0
+  - name: Walls
+    uniqueID: 360832569
+    locked: 0
+  - name: Corner
+    uniqueID: 943421115
+    locked: 0
+  - name: Bean
+    uniqueID: 165558643
+    locked: 0
+  m_RenderingLayers:
+  - Default
